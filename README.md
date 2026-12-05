@@ -52,7 +52,7 @@ This project is not affiliated with the KeePassXC project. An independent Safari
 Clone the repository with its submodule:
 
 ```bash
-git clone --recursive <your-repo-url>
+git clone --recursive https://github.com/Bastilms/KeepassXC-safari.git
 ```
 
 If you already cloned without `--recursive`:
