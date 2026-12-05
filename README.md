@@ -68,7 +68,7 @@ Edit `Config.xcconfig`:
 
 The extensions use `APP_BUNDLE_ID.Extension` and `APP_BUNDLE_ID.CredentialProvider`. The shared keychain access group is `<TeamID>.<APP_BUNDLE_ID>.shared`.
 
-In the Apple Developer portal, create three explicit App IDs, one for each target. The credential provider App ID needs the **AutoFill Credential Provider** capability. No App Group is needed.
+In the Apple Developer portal, create three explicit App IDs, one for each target. The app App ID (`APP_BUNDLE_ID`) and the credential provider App ID both need the **AutoFill Credential Provider** capability. No App Group is needed.
 
 Open `KeePassXCSafari.xcodeproj`, check **Signing & Capabilities** for all three targets (automatic signing; let Xcode register and fix the identifiers), and build and run the `KeePassXCSafari` scheme.
 
