@@ -24,6 +24,13 @@ This project is not affiliated with the KeePassXC project. An independent Safari
 ## Installation
 
 1. Download the DMG from the GitHub Releases page.
+   Optionally, check it against the SHA-256 checksum file published next to the DMG (`KeePassXCSafari-1.0.dmg.sha256`). Run this in the download folder:
+
+   ```bash
+   shasum -a 256 -c KeePassXCSafari-1.0.dmg.sha256
+   ```
+
+   It must print `OK`.
 2. Open the DMG and drag `KeePassXCSafari` to `Applications`.
 3. Launch the app once.
 
@@ -152,7 +159,7 @@ Project layout:
 
 ## License and credits
 
-This project is licensed under GPL-3.0-or-later (see `LICENSE`). It includes and modifies KeePassXC-Browser, which is licensed under GPL-3.0, so the combined work is distributed under the GPL.
+This project is licensed under GPL-3.0 (see `LICENSE`). It includes and modifies KeePassXC-Browser, which is licensed under GPL-3.0, so the combined work is distributed under the GPL.
 
 Credits:
 
