@@ -395,11 +395,11 @@
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = App/KeePassXCSafari.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = 9VJJ6ZDWXW;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = App/Info.plist;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
@@ -410,11 +410,11 @@
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = App/KeePassXCSafari.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = 9VJJ6ZDWXW;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = App/Info.plist;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
@@ -425,11 +425,11 @@
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = WebExtensionHandler/KeePassXCSafariExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = WebExtensionHandler/Info.plist;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).Extension";
 				PRODUCT_NAME = KeePassXCSafariExtension;
 				SKIP_INSTALL = YES;
@@ -441,11 +441,11 @@
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = WebExtensionHandler/KeePassXCSafariExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = WebExtensionHandler/Info.plist;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).Extension";
 				PRODUCT_NAME = KeePassXCSafariExtension;
 				SKIP_INSTALL = YES;
@@ -457,11 +457,11 @@
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = CredentialProvider/KeePassXCCredentialProvider.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = 9VJJ6ZDWXW;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = CredentialProvider/Info.plist;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).CredentialProvider";
 				PRODUCT_NAME = KeePassXCCredentialProvider;
 				SKIP_INSTALL = YES;
@@ -473,11 +473,11 @@
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = CredentialProvider/KeePassXCCredentialProvider.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_TEAM = 9VJJ6ZDWXW;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = CredentialProvider/Info.plist;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).CredentialProvider";
 				PRODUCT_NAME = KeePassXCCredentialProvider;
 				SKIP_INSTALL = YES;

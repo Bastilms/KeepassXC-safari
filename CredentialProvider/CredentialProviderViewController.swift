@@ -68,7 +68,8 @@ final class CredentialProviderViewController: ASCredentialProviderViewController
             let uuid = login.uuid
             Task { @MainActor in
                 do {
-                    let code = try await runDetached { try fetchTOTP(uuid: uuid) }
+                    let group = try keychainAccessGroup()
+                    let code = try await runDetached { try fetchTOTP(uuid: uuid, keychainGroup: group) }
                     extensionContext.completeOneTimeCodeRequest(using: ASOneTimeCodeCredential(code: code), completionHandler: nil)
                 } catch {
                     model.content = .message(error.localizedDescription)

@@ -26,6 +26,15 @@ enum LookupResult: Sendable {
     case logins([Login])
 }
 
+/// Returns true if KeePassXC recognizes at least one of the stored associations.
+/// KeePassXC only answers get-logins / get-totp after a successful test-associate in the current session.
+private func hasValidAssociation(_ client: KeePassXCClient, _ associations: [Association]) throws -> Bool {
+    for association in associations where try client.testAssociate(association) {
+        return true
+    }
+    return false
+}
+
 /// Loads the stored associations and asks KeePassXC for entries matching `url`. Blocking; call off the main thread.
 func lookupLogins(url: String, keychainGroup: String) throws -> LookupResult {
     let associations = try KeychainAssociationStore(service: associationService, accessGroup: keychainGroup).load()
@@ -34,13 +43,23 @@ func lookupLogins(url: String, keychainGroup: String) throws -> LookupResult {
     }
     let client = try KeePassXCClient()
     try client.changePublicKeys()
+    guard try hasValidAssociation(client, associations) else {
+        return .notConnected
+    }
     return .logins(try client.getLogins(url: url, associations: associations))
 }
 
 /// Fetches the TOTP code for one entry. Blocking; call off the main thread.
-func fetchTOTP(uuid: String) throws -> String {
+func fetchTOTP(uuid: String, keychainGroup: String) throws -> String {
+    let associations = try KeychainAssociationStore(service: associationService, accessGroup: keychainGroup).load()
+    guard !associations.isEmpty else {
+        throw KeePassXCClientError.notAssociated
+    }
     let client = try KeePassXCClient()
     try client.changePublicKeys()
+    guard try hasValidAssociation(client, associations) else {
+        throw KeePassXCClientError.notAssociated
+    }
     return try client.getTOTP(uuid: uuid)
 }
 

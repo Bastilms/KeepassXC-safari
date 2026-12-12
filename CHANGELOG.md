@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-12-12
+
+### Fixed
+
+- AutoFill credential provider: KeePassXC returned error 8 (association failed) and no entries were shown, because the provider requested logins and one-time codes without first confirming its stored connection (`test-associate`).
+
 ## [1.0] - 2026-12-05
 
 ### Added

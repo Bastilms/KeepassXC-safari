@@ -24,10 +24,10 @@ This project is not affiliated with the KeePassXC project. An independent Safari
 ## Installation
 
 1. Download the DMG from the GitHub Releases page.
-   Optionally, check it against the SHA-256 checksum file published next to the DMG (`KeePassXCSafari-1.0.dmg.sha256`). Run this in the download folder:
+   Optionally, check it against the SHA-256 checksum file published next to the DMG (`KeePassXCSafari-<version>.dmg.sha256`). Run this in the download folder:
 
    ```bash
-   shasum -a 256 -c KeePassXCSafari-1.0.dmg.sha256
+   shasum -a 256 -c KeePassXCSafari-<version>.dmg.sha256
    ```
 
    It must print `OK`.
